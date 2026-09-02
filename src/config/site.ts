@@ -5,7 +5,7 @@ export const siteConfig = {
   title: "Ikhsan Kamil - Fullstack Developer",
   description: "Saya adalah Fullstack Developer yang berfokus pada membangun solusi digital yang relevan, terstruktur, dan memberikan hasil nyata.",
   url: "https://ikhsankamil.dev",
-  avability: "Terbuka untuk peluang baru",
+  availability: "Terbuka untuk peluang baru",
   email: "ikhsankamil0594@gmail.com",
   location: "Bandung, Indonesia",
 //   cvurl: "/",

@@ -10,8 +10,7 @@
   --color-dark: #17110d;
   --color-border: #ece4df;
 
-  --font-poppins:
-    "Poppins", "Poppins Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-poppins: "Poppins", "Poppins Fallback", ui-sans-serif, system-ui, sans-serif;
   --font-mono-custom: var(--font-geist-mono), ui-monospace, monospace;
 }
 

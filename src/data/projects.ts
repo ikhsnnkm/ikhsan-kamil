@@ -24,10 +24,18 @@ export const projects: Project[] = [
       "saya membangun LocalMarket sebagai marketplace fashion fullstack menggunakan HTML, Tailwind CSS, dan Vanilla Javascript pada frontend, kemudian menghubungkannya dengan REST API berbasis EXpress.js dan PostgreSQL menggunakan raw SQL. SIstem mencakup katalog produk, pencarian dan kategori, detail produk, keranjang, checkout, serta pengelolaan produk melalui admin.",
     impact:
       "LocalMarket menghasilkan alur belanja end-to-end dari eksplorasi produk hingga pembuatan pesanan. Proses checkout menggunakan database transaction untuk menjaga konsistensi stok, order, dan order items ketika transaksi berhasil maupun mengalami kegagalan.",
-    image: "",
+    image: "/assets/project/ComingSoon.svg",
     imageAlt: "Tampilan storefront LocalMarket untuk brand fashion lokal",
     liveUrl: "",
     githubUrl: "",
     featured: true,
   },
 ];
+
+export function getProjectBySlug(slug: string): Project | undefined {
+  return projects.find((projects) => projects.slug === slug);
+}
+
+export function getFeaturedProjects(): Project[] {
+  return projects.filter((project) => project.featured);
+}
