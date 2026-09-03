@@ -8,11 +8,11 @@ export const siteConfig = {
   availability: "Terbuka untuk peluang baru",
   email: "ikhsankamil0594@gmail.com",
   location: "Bandung, Indonesia",
-//   cvurl: "/",
-//   social: {
-//     github: "",
-//     linkedin: "",
-//   },
+  cvurl: "/assets/Muhammad Ikhsan Kamil - CV.pdf",
+  social: {
+    github: "https://github.com/ikhsnnkm",
+    linkedin: "",
+  },
 } as const;
 
 export type NavLink = {
@@ -21,15 +21,15 @@ export type NavLink = {
 }
 
 export const navLinks: NavLink[] = [
-    {label: "Project", href:""},
-    {label: "Service", href:""},
-    {label: "About", href:""},
-    {label: "Contact", href:""},
+  { label: "Project", href: "/projects" },
+  { label: "Service", href: "/#services" },
+  { label: "About", href: "/story" },
+  { label: "Contact", href: "/contact" },
 ];
 
-export const footerNavLinks: NavLink [] = [
-    {label: "Github", href:""},
-    {label: "LinkedIn", href:""},
-    {label: "Read Cv", href:""},
-    {label: "Email", href:""},
+export const footerNavLinks: NavLink[] = [
+  { label: "Github", href: siteConfig.social.github },
+  { label: "LinkedIn", href: siteConfig.social.linkedin || "#" },
+  { label: "Read CV", href: siteConfig.cvurl },
+  { label: "Email", href: `mailto:${siteConfig.email}` },
 ];

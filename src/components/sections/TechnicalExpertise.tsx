@@ -10,14 +10,13 @@ export function TechnicalExpertise() {
     >
       <div className="grid gap-14 lg:grid-cols-2 lg:gap-16">
         <div>
-          <SectionEyebrow>Capabilities</SectionEyebrow>
+          <SectionEyebrow>Kemampuan</SectionEyebrow>
           <h2 className="mt-3 text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-            Technical Expertise
+            Keahlian &amp; Technical Expertise
           </h2>
           <p className="mt-4 max-w-md text-sm leading-relaxed text-muted">
-            Bridging the gap between design and complex backend architecture.
-            I deliver complete solutions that are as beautiful as they are
-            functional.
+            Menghubungkan antarmuka desain yang modern dengan arsitektur backend yang kompleks.
+            Saya menghadirkan solusi digital menyeluruh yang responsif, terstruktur, dan siap pakai.
           </p>
 
           <div className="mt-8 overflow-hidden rounded-2xl bg-dark shadow-[0_25px_50px_-25px_rgba(23,17,13,0.6)]">

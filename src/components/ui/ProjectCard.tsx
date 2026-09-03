@@ -40,7 +40,7 @@ export function ProjectCard({
             </Link>
             
             <div className="flex flex-1 flex-col gap-4 p-6 lg:p-7">
-                <div className="flex flex-warp gap-2">
+                <div className="flex flex-wrap gap-2">
                     {project.tags.map((tag) => (
                         <Badge key={tag}>{tag}</Badge>
                     ))}
@@ -57,8 +57,8 @@ export function ProjectCard({
                 href={`/projects/${project.slug}`}
                 className="mt-auto inline-flex w-fit items-center gap-1.5 font-mono text-xs font-semibold uppercase tracking-[0.12em] text-ink transition-colors hover:text-accent"
                 >
-                View Project
-                <ArrowUpRight/>
+                Lihat Detail Project
+                <ArrowUpRight className="h-4 w-4" />
                 </Link>
             </div>
         </article>

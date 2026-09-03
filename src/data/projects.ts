@@ -5,27 +5,97 @@ export const projects: Project[] = [
     slug: "localmarket",
     title: "LocalMarket",
     category: "Fashion Marketplace",
-    tags: ["Fashion", "E-commerce", "Fullstack"],
+    tags: ["Fashion", "E-Commerce", "Fullstack"],
     description:
-      "Marketplace fashion untuk brand lokal yang menjual pakaian dan apparel, dibangun end-to-end",
+      "Platform marketplace fashion modern untuk brand lokal, dirancang end-to-end dengan manajemen stok dan sistem transaksi berbasis database.",
     role: "Fullstack Developer",
     technologies: [
       "HTML5",
       "Tailwind CSS",
       "JavaScript",
-      "Axions",
+      "Axios",
       "Node.js",
       "Express.js",
-      "PstgreSQL",
+      "PostgreSQL",
     ],
     problem:
-      "Brand fashion membutuhkan storefront yang tidak hanya menarik secara visual, tetapi juga mampu mengelola katalog produk, stok, keranjang, dan proses pemesanan, secara konsisten dari sisi frontend hingga backend.",
+      "Brand fashion lokal memerlukan platform digital yang efisien untuk mengelola katalog produk, transaksi stok, serta checkout tanpa kendala inkonsistensi data.",
     solution:
-      "saya membangun LocalMarket sebagai marketplace fashion fullstack menggunakan HTML, Tailwind CSS, dan Vanilla Javascript pada frontend, kemudian menghubungkannya dengan REST API berbasis EXpress.js dan PostgreSQL menggunakan raw SQL. SIstem mencakup katalog produk, pencarian dan kategori, detail produk, keranjang, checkout, serta pengelolaan produk melalui admin.",
+      "Membangun platform fullstack menggunakan HTML5, Tailwind CSS, dan Vanilla JavaScript pada frontend, terintegrasi dengan REST API Express.js dan PostgreSQL. Mengimplementasikan database transaction pada alur checkout untuk menjamin integritas data stok.",
     impact:
-      "LocalMarket menghasilkan alur belanja end-to-end dari eksplorasi produk hingga pembuatan pesanan. Proses checkout menggunakan database transaction untuk menjaga konsistensi stok, order, dan order items ketika transaksi berhasil maupun mengalami kegagalan.",
+      "Menghasilkan ekosistem e-commerce terstruktur dengan waktu respon cepat, pengalaman checkout yang aman, dan pengelolaan produk admin yang intuitif.",
     image: "/assets/project/ComingSoon.svg",
     imageAlt: "Tampilan storefront LocalMarket untuk brand fashion lokal",
+    liveUrl: "",
+    githubUrl: "",
+    featured: true,
+  },
+  {
+    slug: "eventhub-platform",
+    title: "EventHub Platform (Siap Edit)",
+    category: "Event & Ticketing SaaS",
+    tags: ["SaaS", "Next.js", "TypeScript"],
+    description:
+      "Sistem manajemen dan pendaftaran event berbasis cloud dengan fitur manajemen peserta, e-ticket QR code, dan dasbor analitik.",
+    role: "Fullstack Developer",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Prisma",
+      "PostgreSQL",
+    ],
+    problem:
+      "Penyelenggara event sering kesulitan mengelola registrasi massal dan validasi tiket masuk di lokasi secara cepat.",
+    solution:
+      "Mengembangkan aplikasi web Next.js dengan arsitektur serverless, integrasi QR code scanner untuk check-in, dan dasbor analitik real-time.",
+    impact:
+      "Meningkatkan kecepatan verifikasi pendaftaran di lokasi dan memberikan wawasan analitik penjualan tiket secara langsung.",
+    image: "/assets/project/ComingSoon.svg",
+    imageAlt: "Tampilan dasbor EventHub Platform",
+    liveUrl: "",
+    githubUrl: "",
+    featured: true,
+  },
+  {
+    slug: "devpulse-dashboard",
+    title: "DevPulse Monitoring (Siap Edit)",
+    category: "Developer Tooling",
+    tags: ["Dashboard", "React", "REST API"],
+    description:
+      "Dasbor pemantauan kinerja aplikasi dan status server berlatensi rendah untuk tim pengembang software.",
+    role: "Frontend Developer",
+    technologies: ["React", "TypeScript", "Tailwind CSS", "Chart.js", "REST API"],
+    problem:
+      "Tim teknis membutuhkan antarmuka pemantauan metrik server yang bersih dan responsif tanpa lag visual saat pembaruan data tinggi.",
+    solution:
+      "Merancang UI dasbor interaktif menggunakan React dan WebSockets untuk rendering metrik server dan log sistem secara real-time.",
+    impact:
+      "Mempermudah pemantauan performa aplikasi dengan respons visual instan dan tampilan visualisasi data yang informatif.",
+    image: "/assets/project/ComingSoon.svg",
+    imageAlt: "Tampilan dasbor DevPulse Monitoring",
+    liveUrl: "",
+    githubUrl: "",
+    featured: true,
+  },
+  {
+    slug: "nexus-api-gateway",
+    title: "Nexus Service Engine (Siap Edit)",
+    category: "Backend Architecture",
+    tags: ["Backend", "Node.js", "Security"],
+    description:
+      "Arsitektur backend API & middleware yang menangani otentikasi terpusat, rate limiting, dan manajemen data terstruktur.",
+    role: "Backend Developer",
+    technologies: ["Node.js", "Express.js", "PostgreSQL", "Redis", "JWT", "Docker"],
+    problem:
+      "Skalabilitas aplikasi terhambat oleh proses otentikasi yang lambat dan manajemen query database yang tidak teroptimasi.",
+    solution:
+      "Membangun microservice backend dengan caching layer Redis dan strategi indexing database PostgreSQL untuk optimasi query.",
+    impact:
+      "Memotong waktu respon API secara signifikan dan menjaga keamanan akses aplikasi secara konsisten.",
+    image: "/assets/project/ComingSoon.svg",
+    imageAlt: "Tampilan diagram arsitektur Nexus Service Engine",
     liveUrl: "",
     githubUrl: "",
     featured: true,

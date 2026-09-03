@@ -15,23 +15,23 @@ export function Hero() {
             <span className="block">Fullstack</span>
             <span className="block text-accent">[Developer]</span>
             <span className="block">
-              building digital products with purpose.
+              Membangun produk digital berdampak.
             </span>
           </h1>
 
           <p className="mt-6 max-w-md text-base leading-relaxed text-muted">
             Saya membangun website dan aplikasi web dari frontend hingga
             backend, dengan perhatian pada pengalaman pengguna, struktur yang
-            rapi, dan bagaimana semuanya bekerja di balik layar.
+            rapi, dan sistem yang andal di balik layar.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-4">
             <Button href="/projects" variant="primary">
-              View Project
+              Lihat Project
               <span aria-hidden>→</span>
             </Button>
             <Button href="/contact" variant="secondary">
-              Let's Connect
+              Hubungi Saya
             </Button>
           </div>
         </div>
